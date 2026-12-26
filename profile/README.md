@@ -1,14 +1,19 @@
 # LinCastr
 
-We bring software to Linux.
+**We bring software to Linux.** Many tools people rely on every day are missing or poorly supported there, so we port them or build native ones.
 
-LinCastr is an open-source organization focused on porting and building applications for the Linux desktop. Many tools that people rely on every day are either unavailable on Linux or poorly supported there. We work to close that gap with native, well-maintained alternatives and ports.
+## Projects
 
-## What we do
+| | Project | What it does |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/lincastr-mods.svg" width="48" alt="" /> | [**lin-mods**](https://github.com/LinCastr/lin-mods) | Mod manager for Steam, Heroic, Lutris and Bottles games. |
+| <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/linmin-vpn.svg" width="48" alt="" /> | [**linmin-vpn**](https://github.com/LinCastr/linmin-vpn) | Native front end for Radmin VPN: tray, no terminal, no sudo prompts. |
+| <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/linblox-studio.svg" width="48" alt="" /> | [**linblox-studio**](https://github.com/LinCastr/linblox-studio) | Roblox Studio on Linux: Wine/DXVK manager and AI game studio. |
+| <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/linchat.svg" width="48" alt="" /> | [**linchat**](https://github.com/LinCastr/linchat) | Voice, video and text chat with screen sharing on Linux/Wayland. |
+| <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/lindesk.png" width="48" alt="" /> | [**lindesk**](https://github.com/LinCastr/lindesk) | Low-latency remote desktop with a native Wayland host. |
+| <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/sketchup-linux.svg" width="48" alt="" /> | [**sketchup-linux**](https://github.com/LinCastr/sketchup-linux) | SketchUp 2027 and LayOut on Linux with Wine (unofficial, experimental). |
 
-- Port applications and tools to Linux so users don't have to give up their workflow or switch systems
-- Build native Linux (maybe also Windows) software that feels at home on the desktop
-- Maintain our projects in the open, with clear documentation and a welcoming community
+Also: [**hollow-wired**](https://github.com/LinCastr/hollow-wired) (Hyprland desktop shell) and [**FileCastr**](https://github.com/LinCastr/FileCastr) (GTK4 file viewer and media player).
 
 ## Our principles
 
@@ -18,39 +23,14 @@ LinCastr is an open-source organization focused on porting and building applicat
 - **Respect for users.** No unnecessary tracking, no bloat, and no lock-in.
 - **Honesty.** The truth is the most important thing in our organization. If something is vibecoded, we will tell you it is.
 
-## Tech Stack
+## Built with
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=antigravity&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white)
-![CachyOS](https://img.shields.io/badge/CachyOS-08A283?style=for-the-badge&logo=cachyos&logoColor=white)
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
-![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=for-the-badge&logo=hyprland&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![QML](https://img.shields.io/badge/QML-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+<img src="https://skillicons.dev/icons?i=rust,python,lua,qt,bash,linux,arch" alt="Rust, Python, Lua, Qt, Bash, Linux, Arch" />
 
-## Projects
-
-Our projects live in the repositories of this organization. Browse them to see what we're currently working on, and star the ones you like to follow their progress.
+We also build with AI (Claude and Antigravity).
 
 ## Contributing
 
-We welcome contributions of all kinds, whether code, bug reports, testing on different distributions, documentation, translations, or ideas.
+Code, bug reports, testing on other distros, docs and translations are all welcome. Open an issue in the project's repository, or fork it and send a pull request. Each project has its own guidelines.
 
-1. Find a repository that interests you
-2. Check its issues for something to work on, or open a new one to discuss your idea
-3. Fork the repository and submit a pull request
-
-Each project has its own contributing guidelines, so please read them before getting started.
-
-## Get in touch
-
-- Open an issue in the relevant repository for bugs and feature requests
-- Start a discussion in a repository's Discussions tab for questions and ideas
-
-## License
-
-Unless stated otherwise, our projects are released under open-source licenses. Check each repository for its specific license.
+Unless stated otherwise, our projects are open source. Check each repository for its license.
