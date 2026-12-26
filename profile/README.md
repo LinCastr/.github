@@ -4,15 +4,15 @@
 
 ## Projects
 
-| | Project | What it does |
-|---|---|---|
-| <a href="https://github.com/LinCastr/lin-mods"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/lin-mods.svg" width="48" alt="lin-mods" /></a> | [**lin-mods**](https://github.com/LinCastr/lin-mods) | Mod manager for Steam, Heroic, Lutris, Bottles, and Faugus games. |
-| <a href="https://github.com/LinCastr/linmin-vpn"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/linmin-vpn.svg" width="48" alt="linmin-vpn" /></a> | [**linmin-vpn**](https://github.com/LinCastr/linmin-vpn) | Native front end for Radmin VPN: tray, no terminal, no sudo prompts. |
-| <a href="https://github.com/LinCastr/linblox-studio"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/linblox-studio.svg" width="48" alt="linblox-studio" /></a> | [**linblox-studio**](https://github.com/LinCastr/linblox-studio) | Roblox Studio on Linux: Wine/DXVK manager and AI game studio. |
-| <a href="https://github.com/LinCastr/linchat"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/linchat.svg" width="48" alt="linchat" /></a> | [**linchat**](https://github.com/LinCastr/linchat) | Voice, video and text chat with screen sharing on Linux/Wayland. |
-| <a href="https://github.com/LinCastr/lindesk"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/lindesk.png" width="48" alt="lindesk" /></a> | [**lindesk**](https://github.com/LinCastr/lindesk) | Low-latency remote desktop with a native Wayland host. |
-| <a href="https://github.com/LinCastr/sketchup-linux"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/sketchup-linux.svg" width="48" alt="sketchup-linux" /></a> | [**sketchup-linux**](https://github.com/LinCastr/sketchup-linux) | SketchUp 2027 and LayOut on Linux with Wine (unofficial, experimental). |
-| <a href="https://github.com/LinCastr/hollow-wired"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/hollow-wired.png" width="48" alt="hollow-wired" /></a> | [**hollow-wired**](https://github.com/LinCastr/hollow-wired) | Hyprland desktop shell powered by Quickshell, with Material You theming. |
+| | Project | What it does | Stars |
+|:---:|---|---|:---:|
+| <a href="https://github.com/LinCastr/linmods"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/lin-mods.svg" width="48" alt="lin-mods" /></a> | [**lin-mods**](https://github.com/LinCastr/linmods) | Mod manager for Steam, Heroic, Lutris, Bottles, and Faugus games. | <a href="https://github.com/LinCastr/linmods/stargazers"><img src="https://img.shields.io/github/stars/LinCastr/linmods?style=flat-square&label=%E2%98%85&color=242938&labelColor=1a1b26" alt="lin-mods stars" /></a> |
+| <a href="https://github.com/LinCastr/linmin-vpn"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/linmin-vpn.svg" width="48" alt="linmin-vpn" /></a> | [**linmin-vpn**](https://github.com/LinCastr/linmin-vpn) | Native front end for Radmin VPN: tray, no terminal, no sudo prompts. | <a href="https://github.com/LinCastr/linmin-vpn/stargazers"><img src="https://img.shields.io/github/stars/LinCastr/linmin-vpn?style=flat-square&label=%E2%98%85&color=242938&labelColor=1a1b26" alt="linmin-vpn stars" /></a> |
+| <a href="https://github.com/LinCastr/linblox-studio"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/linblox-studio.svg" width="48" alt="linblox-studio" /></a> | [**linblox-studio**](https://github.com/LinCastr/linblox-studio) | Roblox Studio on Linux: Wine/DXVK manager and AI game studio. | <a href="https://github.com/LinCastr/linblox-studio/stargazers"><img src="https://img.shields.io/github/stars/LinCastr/linblox-studio?style=flat-square&label=%E2%98%85&color=242938&labelColor=1a1b26" alt="linblox-studio stars" /></a> |
+| <a href="https://github.com/LinCastr/linchat"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/linchat.svg" width="48" alt="linchat" /></a> | [**linchat**](https://github.com/LinCastr/linchat) | Voice, video and text chat with screen sharing on Linux/Wayland. | <a href="https://github.com/LinCastr/linchat/stargazers"><img src="https://img.shields.io/github/stars/LinCastr/linchat?style=flat-square&label=%E2%98%85&color=242938&labelColor=1a1b26" alt="linchat stars" /></a> |
+| <a href="https://github.com/LinCastr/lindesk"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/lindesk.png" width="48" alt="lindesk" /></a> | [**lindesk**](https://github.com/LinCastr/lindesk) | Low-latency remote desktop with a native Wayland host. | <a href="https://github.com/LinCastr/lindesk/stargazers"><img src="https://img.shields.io/github/stars/LinCastr/lindesk?style=flat-square&label=%E2%98%85&color=242938&labelColor=1a1b26" alt="lindesk stars" /></a> |
+| <a href="https://github.com/LinCastr/sketchup-linux"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/sketchup-linux.svg" width="48" alt="sketchup-linux" /></a> | [**sketchup-linux**](https://github.com/LinCastr/sketchup-linux) | SketchUp 2027 and LayOut on Linux with Wine (unofficial, experimental). | <a href="https://github.com/LinCastr/sketchup-linux/stargazers"><img src="https://img.shields.io/github/stars/LinCastr/sketchup-linux?style=flat-square&label=%E2%98%85&color=242938&labelColor=1a1b26" alt="sketchup-linux stars" /></a> |
+| <a href="https://github.com/LinCastr/hollow-wired"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/hollow-wired.png" width="48" alt="hollow-wired" /></a> | [**hollow-wired**](https://github.com/LinCastr/hollow-wired) | Hyprland desktop shell powered by Quickshell, with Material You theming. | <a href="https://github.com/LinCastr/hollow-wired/stargazers"><img src="https://img.shields.io/github/stars/LinCastr/hollow-wired?style=flat-square&label=%E2%98%85&color=242938&labelColor=1a1b26" alt="hollow-wired stars" /></a> |
 
 Also: [**FileCastr**](https://github.com/LinCastr/FileCastr) (GTK4 file viewer and media player).
 
@@ -35,7 +35,7 @@ Also: [**FileCastr**](https://github.com/LinCastr/FileCastr) (GTK4 file viewer a
     </td>
     <td valign="top">
       <a href="https://github.com/guilhermegonwiemes"><strong>Guilherme Gon Wiemes</strong></a> · <code>@guilhermegonwiemes</code><br /><br />
-      — <em>"Linux first, practical, and free of bloat."</em>
+      <em>"Linux first, practical, and free of bloat."</em>
     </td>
   </tr>
   <tr>
@@ -46,7 +46,7 @@ Also: [**FileCastr**](https://github.com/LinCastr/FileCastr) (GTK4 file viewer a
     </td>
     <td valign="top">
       <a href="https://github.com/Valcones47"><strong>Vitor Gabriel de Oliveira</strong></a> · <code>@Valcones47</code><br /><br />
-      — <em>"When something doesn't feel efficient enough, I build a better version, just because it's fun."</em>
+      <em>"When something doesn't feel efficient enough, I build a better version, just because it's fun."</em>
     </td>
   </tr>
   <tr>
