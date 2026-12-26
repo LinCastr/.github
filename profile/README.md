@@ -1,7 +1,3 @@
-<p>
-  <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/lincastr.png" width="72" height="72" alt="LinCastr" />
-</p>
-
 # LinCastr
 
 **We bring software to Linux.** Many tools people rely on every day are missing or poorly supported there, so we port them or build native ones.
