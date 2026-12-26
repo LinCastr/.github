@@ -12,8 +12,9 @@
 | <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/linchat.svg" width="48" alt="" /> | [**linchat**](https://github.com/LinCastr/linchat) | Voice, video and text chat with screen sharing on Linux/Wayland. |
 | <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/lindesk.png" width="48" alt="" /> | [**lindesk**](https://github.com/LinCastr/lindesk) | Low-latency remote desktop with a native Wayland host. |
 | <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/sketchup-linux.svg" width="48" alt="" /> | [**sketchup-linux**](https://github.com/LinCastr/sketchup-linux) | SketchUp 2027 and LayOut on Linux with Wine (unofficial, experimental). |
+| <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/hollow-wired.png" width="48" alt="" /> | [**hollow-wired**](https://github.com/LinCastr/hollow-wired) | Hyprland desktop shell powered by Quickshell, with Material You theming. |
 
-Also: [**hollow-wired**](https://github.com/LinCastr/hollow-wired) (Hyprland desktop shell) and [**FileCastr**](https://github.com/LinCastr/FileCastr) (GTK4 file viewer and media player).
+Also: [**FileCastr**](https://github.com/LinCastr/FileCastr) (GTK4 file viewer and media player).
 
 ## Our principles
 
