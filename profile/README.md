@@ -26,11 +26,40 @@ Also: [**FileCastr**](https://github.com/LinCastr/FileCastr) (GTK4 file viewer a
 
 ## Our team
 
-<p>
-  <a href="https://github.com/guilhermegonwiemes"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/team-guilherme.png" width="110" height="110" alt="Guilherme Gon Wiemes" title="Guilherme Gon Wiemes" /></a>
-  <a href="https://github.com/Valcones47"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/team-vitor.png" width="110" height="110" alt="Vitor Gabriel de Oliveira" title="Vitor Gabriel de Oliveira" /></a>
-  <a href="https://github.com/DaviPohl"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/team-davi.png" width="110" height="110" alt="DaviPohl" title="DaviPohl" /></a>
-</p>
+<table>
+  <tr>
+    <td width="112" align="center">
+      <a href="https://github.com/guilhermegonwiemes">
+        <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/team-guilherme.png" width="96" height="96" alt="Guilherme Gon Wiemes" />
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/guilhermegonwiemes"><strong>Guilherme Gon Wiemes</strong></a><br /><br />
+      — <em>"Linux first, practical, and free of bloat."</em>
+    </td>
+  </tr>
+  <tr>
+    <td width="112" align="center">
+      <a href="https://github.com/Valcones47">
+        <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/team-vitor.png" width="96" height="96" alt="Vitor Gabriel de Oliveira" />
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/Valcones47"><strong>Vitor Gabriel de Oliveira</strong></a><br /><br />
+      — <em>"When something doesn't feel efficient enough, I build a better version, just because it's fun."</em>
+    </td>
+  </tr>
+  <tr>
+    <td width="112" align="center">
+      <a href="https://github.com/DaviPohl">
+        <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/team-davi.png" width="96" height="96" alt="Davi Pohl" />
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/DaviPohl"><strong>Davi Pohl</strong></a>
+    </td>
+  </tr>
+</table>
 
 ## Built with
 
