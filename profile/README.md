@@ -30,7 +30,7 @@ Also: [**FileCastr**](https://github.com/LinCastr/FileCastr) (GTK4 file viewer a
   <tr>
     <td width="112" align="center">
       <a href="https://github.com/guilhermegonwiemes">
-        <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/team-guilherme.png" width="96" height="96" alt="Guilherme Gon Wiemes" />
+        <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/team-guilherme.png?v=2" width="96" height="96" alt="Guilherme Gon Wiemes" />
       </a>
     </td>
     <td valign="top">
@@ -52,7 +52,7 @@ Also: [**FileCastr**](https://github.com/LinCastr/FileCastr) (GTK4 file viewer a
   <tr>
     <td width="112" align="center">
       <a href="https://github.com/DaviPohl">
-        <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/team-davi.png" width="96" height="96" alt="Davi Pohl" />
+        <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/team-davi.png?v=2" width="96" height="96" alt="Davi Pohl" />
       </a>
     </td>
     <td valign="top">
