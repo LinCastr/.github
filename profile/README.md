@@ -72,3 +72,9 @@ We also build with AI (Claude and Antigravity).
 Code, bug reports, testing on other distros, docs and translations are all welcome. Open an issue in the project's repository, or fork it and send a pull request. Each project has its own guidelines.
 
 Unless stated otherwise, our projects are open source. Check each repository for its license.
+
+## Awards
+
+| | Competition | Award | Date |
+|:---:|---|---|---|
+| <a href="https://github.com/LinCastr/veritas-ai-hackathon-2026"><img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/award-veritas.svg" width="48" alt="Veritas AI Hackathon 2026" /></a> | [**Veritas AI International High School Hackathon 2026**](https://github.com/LinCastr/veritas-ai-hackathon-2026) | Excellence Award | Nov 2026 |
