@@ -41,7 +41,7 @@ Also: [**FileCastr**](https://github.com/LinCastr/FileCastr) (GTK4 file viewer a
   <tr>
     <td width="112" align="center">
       <a href="https://github.com/Valcones47">
-        <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/team-vitor.png?v=2" width="96" height="96" alt="Vitor Gabriel de Oliveira" />
+        <img src="https://raw.githubusercontent.com/LinCastr/.github/HEAD/profile/icons/team-vitor.png?v=3" width="96" height="96" alt="Vitor Gabriel de Oliveira" />
       </a>
     </td>
     <td valign="top">
