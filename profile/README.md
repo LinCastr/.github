@@ -1,5 +1,7 @@
 # LinCastr
 
+**English** · [Português](https://github.com/LinCastr/.github/blob/main/profile/README.pt-BR.md) · [Русский](https://github.com/LinCastr/.github/blob/main/profile/README.ru.md)
+
 **We bring software to Linux.** Many tools people rely on every day are missing or poorly supported there, so we port them or build native ones.
 
 ## Projects
